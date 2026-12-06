@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FUNKE | Project Result</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">FUNKE<span>_</span></div>
+  <div class="actions">
+    <button id="copy" type="button">Copy text</button>
+    <button id="print" type="button">Print</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <small>PROJECT RESULT</small>
+    <h1>One text.<br><em>Seven voices.</em></h1>
+    <p>German Industries, with a focus on Robotics, Artificial Intelligence (AI) and Machine Learning (ML).</p>
+  </section>
+
+  <section class="stats" id="stats" aria-label="Summary"></section>
+
+  <section class="panel">
+    <small>ORDER OF CONTRIBUTORS</small>
+    <h2>Who wrote which part</h2>
+    <ol class="order" id="order"></ol>
+  </section>
+
+  <section class="panel">
+    <div class="head">
+      <div><small>SENTENCES</small><h2 id="viewtitle">By contributor</h2></div>
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tab-parts" aria-selected="true" type="button">By contributor</button>
+        <button role="tab" id="tab-text" aria-selected="false" type="button">Full text</button>
+      </div>
+    </div>
+    <div id="parts"></div>
+    <article id="fulltext" class="fulltext" hidden></article>
+  </section>
+</main>
+
+<footer>FUNKE / TEAM WORKSPACE</footer>
+<script src="script.js"></script>
+</body>
+</html>
