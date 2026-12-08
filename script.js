@@ -1,49 +1,86 @@
 /* FUNKE project result page.
    To change the content, edit only the PARTS list below (keep the order = order of delivery). */
+
 const PARTS = [
   { name: "Hamza", time: "12/6/2026, 4:27:30 PM", sentences: [
-    "Deutschland hat viele Autos..",
+    "Deutschland hat viele Autos.",
     "Deutschland hat auch viele Maschinen.",
     "Viele Menschen arbeiten in Fabriken.",
     "Dort bauen sie neue Autos.",
-    "Roboter helfen ihnen dabei." ] },
+    "Roboter helfen ihnen dabei."
+  ] },
   { name: "moatz", time: "12/6/2026, 5:20:12 PM", sentences: [
     "Die Roboter arbeiten jeden Tag.",
     "Sie sind sehr schnell.",
     "Computer helfen den Robotern.",
     "Sie sparen Zeit.",
-    "Die Arbeit ist jetzt leichter." ] },
+    "Die Arbeit ist jetzt leichter."
+  ] },
   { name: "belal", time: "12/6/2026, 5:34:51 PM", sentences: [
     "Computer sind sehr wichtig.",
     "Sie sehen kleine Fehler.",
     "Sie helfen den Maschinen.",
     "Die Maschinen arbeiten besser.",
-    "So bauen die Firmen gute Autos." ] },
+    "So bauen die Firmen gute Autos."
+  ] },
   { name: "Amr", time: "12/6/2026, 6:12:51 PM", sentences: [
     "Viele Roboter arbeiten in großen Fabriken.",
     "Sie tragen große Kisten.",
     "Sensoren helfen den Maschinen.",
     "So gibt es weniger Probleme.",
-    "Die Fabriken arbeiten jeden Tag." ] },
+    "Die Fabriken arbeiten jeden Tag."
+  ] },
   { name: "zied", time: "12/6/2026, 6:28:48 PM", sentences: [
     "Die Fabriken sind sehr modern.",
     "Viele Computer helfen dort.",
-    "KI erkennt Probleme sofort auf dem Bildschirm.",
-    "Sie findet kleine Probleme.",
-    "Die Arbeit wird immer besser." ] },
+    "KI hilft den Menschen.",
+    "Sie findet kleine Fehler.",
+    "Die Arbeit wird immer besser."
+  ] },
   { name: "amira", time: "12/6/2026, 7:28:07 PM", sentences: [
     "Die Autos sind jetzt sehr gut.",
     "Viele Menschen kaufen deutsche Autos.",
     "Sie mögen diese Autos.",
     "Die Fabriken brauchen viele Menschen.",
-    "So haben viele Menschen Arbeit." ] },
+    "So haben viele Menschen Arbeit."
+  ] },
   { name: "taim", time: "12/6/2026, 7:33:11 PM", sentences: [
     "Auch junge Menschen arbeiten dort.",
     "Sie lernen neue Dinge.",
     "Sie sehen viele Roboter.",
     "Auch Schulen lernen über KI.",
-    "Deutschland hat eine gute Zukunft." ] }
+    "Deutschland hat eine gute Zukunft."
+  ] },
+  { name: "Nadine", time: "12/8/2026", sentences: [
+    "Die jungen Menschen lernen viel.",
+    "Sie arbeiten mit Robotern.",
+    "Sie lernen auch am Computer.",
+    "Sie bauen neue Maschinen.",
+    "Sie helfen den Firmen."
+  ] },
+  { name: "Marly", time: "12/8/2026", sentences: [
+    "Die Firmen bekommen neue Maschinen.",
+    "Die Maschinen arbeiten sehr schnell.",
+    "Sie helfen bei der Arbeit.",
+    "Die Autos werden immer besser.",
+    "Viele Menschen kaufen sie."
+  ] },
+  { name: "Ahmed", time: "12/8/2026", sentences: [
+    "Die Autos fahren in viele Länder.",
+    "Viele Menschen mögen deutsche Autos.",
+    "Die Firmen sind sehr froh.",
+    "Sie bauen noch mehr Autos.",
+    "Sie brauchen neue Ideen."
+  ] },
+  { name: "Mohamed", time: "12/8/2026", sentences: [
+    "Neue Ideen sind sehr wichtig.",
+    "Die Menschen lernen neue Dinge.",
+    "Roboter helfen auch in Zukunft.",
+    "Computer helfen den Menschen.",
+    "Deutschland hat eine gute Zukunft."
+  ] }
 ];
+
 
 const $ = id => document.getElementById(id);
 // Build elements with textContent only, so names/sentences are never interpreted as HTML.
