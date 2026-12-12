@@ -44,7 +44,7 @@ const PARTS = [
     "Die Arbeit wird immer besser."
   ] },
 
-  { name: "amira", time: "12/6/2026, 7:28:07 PM", sentences: [
+  { name: "Marly", time: "12/6/2026, 7:28:07 PM", sentences: [
     "Die Autos sind jetzt sehr gut.",
     "Viele Menschen kaufen deutsche Autos.",
     "Sie mögen diese Autos.",
@@ -68,7 +68,7 @@ const PARTS = [
     "Sie helfen den Firmen."
   ] },
 
-  { name: "Marly", time: "12/8/2026", sentences: [
+  { name: "amira", time: "12/8/2026", sentences: [
     "Die Firmen bekommen neue Maschinen.",
     "Die Maschinen arbeiten sehr schnell.",
     "Sie helfen bei der Arbeit.",
